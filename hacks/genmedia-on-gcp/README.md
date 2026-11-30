@@ -60,14 +60,14 @@ Every animated show has compelling characters that contribute meaningfully to th
 
 Your mission is to introduce **a single new character** to the animated series *Chronicles of 802,701 AD*—someone who unmistakably belongs to either the Overworld **Eloi** or the Underworld **Morlocks**.
 
-**Context:** *Chronicles of 802,701 AD* is an adventurous, stylized sci-fi animated series set in the distant Earth of H.G. Wells's *The Time Machine*. Following the mysterious arrival of **the Time Traveller**—and the spark of curiosity left behind with **Weena**—an ancient equilibrium is beginning to stir between two starkly different worlds that evolved in isolation:
+**Context:** *Chronicles of 802,701 AD* is an adventurous, stylized sci-fi animated series set in the distant Earth of H.G. Wells's *The Time Machine* (802,701 AD), where an ancient equilibrium is beginning to shift between two starkly different worlds that evolved in isolation:
 
 - **The Overworld & the Eloi**: Across the sunlit **Thames Valley**, ruined marble colonnades, blooming fruit orchards, overgrown botanical pavilions, and crystalline arches form an ethereal surface paradise. The **Eloi** are graceful, sun-kissed surface dwellers dressed in flowing woven tunics, sun-bleached ivory and sage linens, botanical gold accents, and living floral or jade ornaments—curious, expressive, and newly awakened to the forgotten history hidden among their sunlit ruins.
 - **The Underworld & the Morlocks**: Far beneath the gardens lie the **Great Machine Caverns**, a vast nocturnal abyss of colossal churning brass-and-iron turbines, furnace-amber forge glow, electric-cyan condenser coils, and towering subterranean scaffolding. The **Morlocks** are pale, resourceful subterranean engineers recognizable by their large, expressive light-sensitive eyes (often paired with brass or tinted goggles), weathered utility harnesses, rugged workwear, and salvaged mechanical gear built to tend the ancient engines that sustain the world above.
 
-Linking and haunting both realms are iconic thresholds from the book: **the White Sphinx** (the towering weathered pedestal on the Overworld lawn whose bronze doors once guarded the vanished **Time Machine**), **the Great Wells** (immense circular shafts plunging straight from the sunlit gardens down into the roaring Morlock machinery below), and **the Palace of Green Porcelain** (a vast, half-ruined ancient museum of forgotten science and glass-cased relics rising on a distant hill—a shared frontier of discovery).
+Linking and haunting both realms are iconic thresholds from the book: **the White Sphinx** (the towering weathered marble monument on the Overworld lawn whose sealed bronze pedestal hides ancient secrets between eras), **the Great Wells** (immense circular shafts plunging straight from the sunlit gardens down into the roaring Morlock machinery below), and **the Palace of Green Porcelain** (a vast, half-ruined ancient museum of forgotten science and glass-cased relics rising on a distant hill—a shared frontier of discovery).
 
-Within this world, you have wide creative freedom: invent your own unseen corners of the **Thames Valley** or the subterranean machine halls, choose any animation aesthetic you love, and decide who your protagonist is—an adventurous Eloi relic-seeker, a sharp-witted Morlock machinist, a rebellious archivist, a messenger, or something entirely unexpected.
+Within this world, you have wide creative freedom: invent your own unseen corners of the **Thames Valley** or the subterranean machine halls, choose any animation aesthetic you love, and design a protagonist who brings a **clear story arc** and an **unexpected twist** to 802,701 AD—whether they are a defiant Eloi relic-seeker, an inventive Morlock machinist, a secret archivist, or something that turns the established order upside down.
 
 > [!NOTE]  
 > This challenge is all about building our story and character. We're expecting you to craft descriptions, which we'll use in the subsequent challenges to create prompts. Your descriptions should be detailed enough to capture the essence of your story, but keep in mind that we're not designing prompts yet.
@@ -85,9 +85,9 @@ Then, start by designing the Core Identity for the character, which should inclu
 
 These characteristics will guide all the visuals we create for the teaser.
 
-Next, create a description of your character. Focus on **one original protagonist** whose silhouette, wardrobe, and attitude unmistakably read as either an **Eloi** or a **Morlock** (keep **the Time Traveller** and **Weena** as background lore rather than co-stars), and make the description detailed enough so that we can achieve consistency from shot to shot in the teaser.
+Next, create a description of your character. Focus on **one original protagonist** whose silhouette, wardrobe, and attitude unmistakably read as either an **Eloi** or a **Morlock**, and make the description detailed enough so that we can achieve consistency from shot to shot in the teaser.
 
-Now, we'll craft an overall narrative to tell the story of the character and what makes them compelling. We will do this by creating textual descriptions of at least three scenes for a teaser describing what happens in each scene and how the character fits into 802,701 AD—rooted in either the sunlit Overworld or the subterranean Underworld, even if their story draws them toward **the White Sphinx**, down **the Great Wells**, or out to **the Palace of Green Porcelain**.
+Now, we'll craft an overall narrative with a **clear story arc** (who they are, what drives them, and what changes) that adds a **new twist to the universe of 802,701 AD**—a discovery, secret, ambition, or disruption that reshapes how viewers see the Overworld and Underworld. Bring this to life by creating textual descriptions of at least three scenes for a teaser describing what happens in each scene and how the character moves through 802,701 AD—rooted in either the sunlit Overworld or the subterranean Underworld, even if their story draws them toward **the White Sphinx**, down **the Great Wells**, or out to **the Palace of Green Porcelain**.
 
 And finally, create a stinger and title for the character that leaves a lasting impression. We'll use that text in our final teaser video.
 
@@ -97,7 +97,7 @@ And finally, create a stinger and title for the character that leaves a lasting 
 ### Success Criteria
 
 - You have created a core identity for a single new **Eloi** or **Morlock** character with the attributes: Character Name, Animation Style, Core Vibe/Keywords, Key Visual Features.
-- You have created a detailed narrative of the character.
+- You have created a detailed narrative with a clear story arc that introduces a fresh twist to the universe of 802,701 AD.
 - You have created a text description/script for at least three scenes that introduce the character into the show.
 - You have created a stinger and title for the character that leaves a lasting impression.
 - Your work is stored in a shared document (e.g. Google Doc) that's accessible by your team.

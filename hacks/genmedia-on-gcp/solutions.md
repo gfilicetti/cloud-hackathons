@@ -28,7 +28,7 @@ If the participants are using Agent Platform Studio for generating the character
 It is helpful for teams to set clear context or system instructions when using Gemini so the generated material fits *Chronicles of 802,701 AD*:
 
 ```text
-We are creating a 45-60 second animated character teaser introducing a single original protagonist to the series Chronicles of 802,701 AD, a stylized sci-fi animated reimagining of H.G. Wells's The Time Machine. Set in 802,701 AD, Earth is split between the sunlit Overworld ruins of the Eloi in the Thames Valley and the subterranean Great Machine Caverns of the nocturnal Morlock engineers beneath the Great Wells, linked by landmarks like the White Sphinx and the Palace of Green Porcelain. Help us design one distinctive, visually memorable Eloi or Morlock protagonist along with a focused scene breakdown.
+We are creating a 45-60 second animated character teaser introducing a single original protagonist to the series Chronicles of 802,701 AD, a stylized sci-fi animated reimagining of H.G. Wells's The Time Machine. Set in 802,701 AD, Earth is split between the sunlit Overworld ruins of the Eloi in the Thames Valley and the subterranean Great Machine Caverns of the nocturnal Morlock engineers beneath the Great Wells, linked by landmarks like the White Sphinx and the Palace of Green Porcelain. Help us design one distinctive, visually memorable Eloi or Morlock protagonist with a clear story arc and an unexpected twist that reshapes this universe, along with a focused scene breakdown.
 ```
 
 Although it's subjective to assess creative deliverables, teams' outputs should be consistent, coherent, faithful to the *Chronicles of 802,701 AD* setting, and concise.
@@ -39,8 +39,8 @@ We're expecting *at least* three scenes, and having 5-7 shorter, focused shots w
 
 During kickoff, emphasize two coaching points to help teams balance world grounding with creative freedom:
 
-- **Room to Invent Within 802,701 AD**: H.G. Wells's *The Time Machine* (1895) is public domain and provides rich anchors—**Eloi**, **Morlocks**, **the White Sphinx**, **the Great Wells**, **the Palace of Green Porcelain**, **the Thames Valley**, **Weena**, and **the Time Traveller**—while leaving huge creative space. Encourage teams to choose any animation style they love (stylized 3D CG, 2D painterly anime, graphic-novel cel-shading, stop-motion claymation, etc.), invent fresh corners of the Overworld or Underworld, and give either an Eloi or a Morlock compelling agency and personality.
-- **One Original Protagonist, Clear Lineage**: Teams should spotlight **one single original character** whose silhouette, clothing, and traits immediately read as either **Eloi** or **Morlock**, rather than blending the two looks or spending reference slots trying to render **the Time Traveller**, **Weena**, or an entire ensemble cast (canonical names work great as spoken voice-over lore or environmental clues).
+- **Room to Invent & Add a Twist Within 802,701 AD**: H.G. Wells's *The Time Machine* (1895) is public domain and provides rich anchors—**Eloi**, **Morlocks**, **the White Sphinx**, **the Great Wells**, **the Palace of Green Porcelain**, and **the Thames Valley**—while leaving huge creative space. Encourage teams to choose any animation style they love (stylized 3D CG, 2D painterly anime, graphic-novel cel-shading, stop-motion claymation, etc.), invent fresh corners of the Overworld or Underworld, and push beyond a static character bio: their protagonist should have a **clear story arc** and introduce a **new twist** that disrupts or deepens the 802,701 AD universe.
+- **One Original Protagonist, Clear Lineage**: Teams should spotlight **one single original character** whose silhouette, clothing, and traits immediately read as either **Eloi** or **Morlock**, rather than blending the two looks or spending reference slots trying to render an entire ensemble cast.
 
 #### Pro Tips for the Students
 
