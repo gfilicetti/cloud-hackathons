@@ -1,8 +1,8 @@
-# New Citizen of Cymbal Circuit: From Concept to Creation with GenMedia
+# Chronicles of 802,701 AD: From Concept to Creation with GenMedia
 
 ## Introduction
 
-Welcome to the coach's guide for the *New Citizen of Cymbal Circuit: From Concept to Creation with GenMedia* gHack. Here you will find links to specific guidance for coaches for each of the challenges.
+Welcome to the coach's guide for the *Chronicles of 802,701 AD: From Concept to Creation with GenMedia* gHack. Here you will find links to specific guidance for coaches for each of the challenges.
 
 > [!NOTE]  
 > If you are a gHacks participant, this is the answer guide. Don't cheat yourself by looking at this guide during the hack!
@@ -25,37 +25,37 @@ If the participants are using Agent Platform Studio for generating the character
 > [!NOTE]  
 > As mentioned in the instructions, using Gemini is fair game, but using the first response verbatim often leads to generic outputs (like yet another architect named Elara). Adding their own creative twist or iterating a couple of times produces much stronger character concepts.
 
-It is helpful for teams to set clear context or system instructions when using Gemini so the generated material fits *Cymbal Circuit*:
+It is helpful for teams to set clear context or system instructions when using Gemini so the generated material fits *Chronicles of 802,701 AD*:
 
 ```text
-We are creating a 45-60 second animated character teaser introducing a single brand-new citizen to the series Cymbal Circuit. Set in the vertical megacity of Cymbal—split between sunlit, organic-futuristic Cymbal Green and neon-drenched, mechanistic Circuit Ward, connected by the bustling Transit Hub—help us design one distinctive, visually memorable protagonist who clearly hails from either Cymbal Green or Circuit Ward, along with a focused scene breakdown.
+We are creating a 45-60 second animated character teaser introducing a single original protagonist to the series Chronicles of 802,701 AD, a stylized sci-fi animated reimagining of H.G. Wells's The Time Machine. Set in 802,701 AD, Earth is split between the sunlit Overworld ruins of the Eloi in the Thames Valley and the subterranean Great Machine Caverns of the nocturnal Morlock engineers beneath the Great Wells, linked by landmarks like the White Sphinx and the Palace of Green Porcelain. Help us design one distinctive, visually memorable Eloi or Morlock protagonist along with a focused scene breakdown.
 ```
 
-Although it's subjective to assess creative deliverables, teams' outputs should be consistent, coherent, faithful to the *Cymbal Circuit* setting, and concise.
+Although it's subjective to assess creative deliverables, teams' outputs should be consistent, coherent, faithful to the *Chronicles of 802,701 AD* setting, and concise.
 
 We're expecting *at least* three scenes, and having 5-7 shorter, focused shots works best for a 45-60 second teaser. Video generation models struggle when too many distinct events are crammed into a single clip:
 
-> Attempting to prompt "A courier leaps off a sky-garden balcony, rides a cargo lift into Circuit Ward, and haggles with a synth-bot merchant" in a single clip will likely result in a muddled or incomplete sequence. Instead, break each beat into its own focused storyboard scene and video clip.
+> Attempting to prompt "An Eloi explorer climbs down a Great Well, explores the roaring Morlock machine caverns, and uncovers a relic inside the Palace of Green Porcelain" in a single clip will likely result in a muddled or incomplete sequence. Instead, break each beat into its own focused storyboard scene and video clip.
 
-During kickoff, you can walk teams through the **Universe Lookbook & Inspiration Pack** hosted in `gs://ghack-genmedia-omni-dev/` (linked in Challenge 1 of the student guide, including the four `world-plates/`, three `motion-clips/`, and `examples/cymbal-circuit-logo.png`). Emphasize two coaching points when sharing these assets:
+During kickoff, emphasize two coaching points to help teams balance world grounding with creative freedom:
 
-- **Inspiration, Not a Rigid Template**: Although the sample pack uses a stylized 3D feature-animation look, teams are completely free—and encouraged—to pick their own animation aesthetic (2D cyberpunk anime, painterly cel-shading, stop-motion claymation, etc.), invent new neighborhoods across Cymbal, and create their own title cards rather than feeling locked into the reference plates.
-- **One Protagonist, Distinct Home Aesthetic**: Even though the sample contact sheets depict human background citizens, teams can design any kind of citizen (human, cyborg, synth-bot, or otherwise)—as long as they spotlight **one single protagonist** whose look immediately reads as either *Cymbal Green* or *Circuit Ward*, rather than blending the two aesthetics or designing reference sheets for an entire ensemble cast.
+- **Room to Invent Within 802,701 AD**: H.G. Wells's *The Time Machine* (1895) is public domain and provides rich anchors—**Eloi**, **Morlocks**, **the White Sphinx**, **the Great Wells**, **the Palace of Green Porcelain**, **the Thames Valley**, **Weena**, and **the Time Traveller**—while leaving huge creative space. Encourage teams to choose any animation style they love (stylized 3D CG, 2D painterly anime, graphic-novel cel-shading, stop-motion claymation, etc.), invent fresh corners of the Overworld or Underworld, and give either an Eloi or a Morlock compelling agency and personality.
+- **One Original Protagonist, Clear Lineage**: Teams should spotlight **one single original character** whose silhouette, clothing, and traits immediately read as either **Eloi** or **Morlock**, rather than blending the two looks or spending reference slots trying to render **the Time Traveller**, **Weena**, or an entire ensemble cast (canonical names work great as spoken voice-over lore or environmental clues).
 
 #### Pro Tips for the Students
 
-- Take **5-10 mins** with your team discussing who your character is, whether they belong to *Cymbal Green* or *Circuit Ward*, and what animation style fits best. Be creative and don't overthink!
+- Take **5-10 mins** with your team discussing who your character is, whether they belong to the Overworld **Eloi** or the Underworld **Morlocks**, and what animation style fits best. Be creative and don't overthink!
 - Focus on your story and keep in mind that you have 45-60 seconds to tell it. Keep each scene focused on one clear action or moment.
 - Parallelize your work:
   - One person can work on the Character Core Identity and detailed physical/wardrobe description.
-  - One person on Animation Style and Color Palette—contrast the warm sunlit greens/golds of *Cymbal Green* with the electric magentas/cyans of *Circuit Ward*. [Cinema palette inspiration here](https://digitalsynopsis.com/design/cinema-palettes-famous-movie-colors/).
+  - One person on Animation Style and Color Palette—contrast the sunlit ivories, botanical greens, and warm golds of the Overworld **Eloi** with the pale steel, furnace ambers, and electric cyans of the Underworld **Morlocks**. [Cinema palette inspiration here](https://digitalsynopsis.com/design/cinema-palettes-famous-movie-colors/).
   - Rest of the team on the scene-by-scene storyline, title card, and stinger.
 
 ## Challenge 2: The Visual Blueprint
 
 ### Notes & Guidance
 
-Participants should take their descriptions from Challenge 1 and use either Gemini or the *AI-powered prompt writing* capabilities in Agent Platform Studio to craft image generation prompts. *Gemini Native Image* (aka *Nano Banana*) should be used both to establish the initial character look and to generate multi-angle views (or a combined character contact sheet). If teams ask what a clean 16:9 turnaround sheet looks like, point them to the minor background-character examples at [sample-contact-sheet-circuit-ward.png](https://storage.googleapis.com/ghack-genmedia-omni-dev/examples/sample-contact-sheet-circuit-ward.png) and [sample-contact-sheet-cymbal-green.png](https://storage.googleapis.com/ghack-genmedia-omni-dev/examples/sample-contact-sheet-cymbal-green.png) in `gs://ghack-genmedia-omni-dev/examples/`.
+Participants should take their descriptions from Challenge 1 and use either Gemini or the *AI-powered prompt writing* capabilities in Agent Platform Studio to craft image generation prompts. *Gemini Native Image* (aka *Nano Banana*) should be used both to establish the initial character look and to generate multi-angle views (or a combined character contact sheet).
 
 > [!IMPORTANT]  
 > Participants should avoid using the *Imagen* family of models for iterative multi-angle character sheets, as *Gemini Native Image* (aka *Nano Banana*) is much better suited for conversational subject consistency across shots.
@@ -105,7 +105,7 @@ Google Vids is a web-based video creation app that makes assembling clips, text 
 
 ### Notes & Guidance
 
-Participants will use **Gemini TTS** in Agent Platform Studio to generate the voice-over tracks for their teaser. Unlike traditional text-to-speech engines that only read text in a fixed preset tone, Gemini TTS operates as an expressive generative voice model: teams can direct vocal persona, emotional delivery, and pacing using natural-language style instructions alongside their script (for example, *"Speak in a wry, streetwise tone with quick, energetic pacing, like an undercity fixer introducing a rival"*).
+Participants will use **Gemini TTS** in Agent Platform Studio to generate the voice-over tracks for their teaser. Unlike traditional text-to-speech engines that only read text in a fixed preset tone, Gemini TTS operates as an expressive generative voice model: teams can direct vocal persona, emotional delivery, and pacing using natural-language style instructions alongside their script (for example, *"Speak in a hushed, fascinated tone with brisk, urgent pacing, like a Morlock engineer unveiling an ancient surface relic"*).
 
 #### Pro Tips for the Students
 
@@ -117,6 +117,6 @@ Participants will use **Gemini TTS** in Agent Platform Studio to generate the vo
 
 ### Notes & Guidance
 
-Participants will use **Lyria** in Agent Platform Studio to compose custom background music for their 45-60 second teaser. Because Lyria responds best to musical and instrumental terminology, coach teams to describe specific instruments, tempo, and mood rather than story plot points (for example, blending warm acoustic plucks and airy flutes for *Cymbal Green* with pulsing analog synth bass and crisp electronic percussion for *Circuit Ward*).
+Participants will use **Lyria** in Agent Platform Studio to compose custom background music for their 45-60 second teaser. Because Lyria responds best to musical and instrumental terminology, coach teams to describe specific instruments, tempo, and mood rather than story plot points (for example, blending warm harp arpeggios, acoustic strings, and airy woodwinds for the Overworld **Eloi** with rhythmic metallic percussion, low brass pulses, and resonant industrial synth drones for the Underworld **Morlocks**).
 
 Remind teams to duck or lower the soundtrack volume in their video editor so the voice-over from Challenge 5 remains clear and intelligible, then export the finished teaser as an **MP4** file.

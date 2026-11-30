@@ -1,8 +1,8 @@
-# New Citizen of Cymbal Circuit: From Concept to Creation with GenMedia
+# Chronicles of 802,701 AD: From Concept to Creation with GenMedia
 
 ## Introduction
 
-Welcome to the future of animation! In this workshop, you will take on the role of a member of the creative team for the animated series *Cymbal Circuit*. Your mission is to create a compelling teaser for a new character joining the show.
+Welcome to the future of animation! In this workshop, you will take on the role of a member of the creative team for the animated series *Chronicles of 802,701 AD*, a stylized sci-fi reimagining of H.G. Wells's classic *The Time Machine*. Your mission is to create a compelling teaser for a new character joining the show.
 
 ![Challenge Overview](./images/character-creation-overview.png)
 
@@ -58,21 +58,16 @@ Every animated show has compelling characters that contribute meaningfully to th
 
 #### The Character
 
-Your mission is to introduce **a single new character** to the animated series *Cymbal Circuit*—someone who clearly hails from **either *Cymbal Green* or *Circuit Ward***.
+Your mission is to introduce **a single new character** to the animated series *Chronicles of 802,701 AD*—someone who unmistakably belongs to either the Overworld **Eloi** or the Underworld **Morlocks**.
 
-**Context:** *Cymbal Circuit* is an adventurous, witty animated series set in **Cymbal**, a towering vertical megacity that evolved in two starkly different futuristic directions:
+**Context:** *Chronicles of 802,701 AD* is an adventurous, stylized sci-fi animated series set in the distant Earth of H.G. Wells's *The Time Machine* (802,701 AD). Following the mysterious arrival of **the Time Traveller**—and the spark of curiosity left behind with **Weena**—an ancient equilibrium is beginning to stir between two starkly different worlds that evolved in isolation:
 
-- **Cymbal Green**: A sunlit organic utopia of gleaming glass towers, lush biodomes, giant canopy trees, turquoise waterways, and solar gliders. Its inhabitants reflect this refined, nature-woven world—dressed in sleek, flowing silhouettes of crisp white, botanical green, and warm gold, accented with smooth bio-ceramics and organic detailing.
-- **Circuit Ward**: A neon-drenched mechanistic undercity of massive churning cogs, industrial scaffolding, rain-slicked night markets, street inventors, and free-thinking synth-bots. Its denizens carry a rugged, streetwise grit—wearing layered utilitarian jackets, heavy workwear, salvaged gear, and exposed mechanical or glowing cybernetic modifications in electric cyan, magenta, and amber.
+- **The Overworld & the Eloi**: Across the sunlit **Thames Valley**, ruined marble colonnades, blooming fruit orchards, overgrown botanical pavilions, and crystalline arches form an ethereal surface paradise. The **Eloi** are graceful, sun-kissed surface dwellers dressed in flowing woven tunics, sun-bleached ivory and sage linens, botanical gold accents, and living floral or jade ornaments—curious, expressive, and newly awakened to the forgotten history hidden among their sunlit ruins.
+- **The Underworld & the Morlocks**: Far beneath the gardens lie the **Great Machine Caverns**, a vast nocturnal abyss of colossal churning brass-and-iron turbines, furnace-amber forge glow, electric-cyan condenser coils, and towering subterranean scaffolding. The **Morlocks** are pale, resourceful subterranean engineers recognizable by their large, expressive light-sensitive eyes (often paired with brass or tinted goggles), weathered utility harnesses, rugged workwear, and salvaged mechanical gear built to tend the ancient engines that sustain the world above.
 
-Connecting these two clashing halves is a central vertical conduit and the bustling **Transit Hub**, a crowded crossroads where citizens from both sides of the city cross paths every day.
+Linking and haunting both realms are iconic thresholds from the book: **the White Sphinx** (the towering weathered pedestal on the Overworld lawn whose bronze doors once guarded the vanished **Time Machine**), **the Great Wells** (immense circular shafts plunging straight from the sunlit gardens down into the roaring Morlock machinery below), and **the Palace of Green Porcelain** (a vast, half-ruined ancient museum of forgotten science and glass-cased relics rising on a distant hill—a shared frontier of discovery).
 
-> [!TIP]  
-> **Universe Lookbook & Inspiration Pack (`gs://ghack-genmedia-omni-dev`)**: Want a visual spark before you start writing? Explore these **optional** concept plates, ambient motion clips, and logo explorations created for the *Cymbal Circuit* universe (you can also import any `gs://ghack-genmedia-omni-dev/` URI directly in Agent Studio). Treat them purely as open-ended creative inspiration—you are encouraged to invent your own corners of Cymbal, choose any animation style, and design your own original title graphics:
->
-> - **World Plates**: [Cymbal Wide](https://storage.googleapis.com/ghack-genmedia-omni-dev/world-plates/env-cymbal-arcology-wide.png) | [Cymbal Green](https://storage.googleapis.com/ghack-genmedia-omni-dev/world-plates/env-cymbal-green.png) | [Circuit Ward](https://storage.googleapis.com/ghack-genmedia-omni-dev/world-plates/env-circuit-ward.png) | [Transit Hub](https://storage.googleapis.com/ghack-genmedia-omni-dev/world-plates/env-border-transit-hub.png)
-> - **Ambient Motion Clips**: [Cymbal Green Flythrough](https://storage.googleapis.com/ghack-genmedia-omni-dev/motion-clips/motion-cymbal-green.mp4) | [Circuit Ward Canyon Flight](https://storage.googleapis.com/ghack-genmedia-omni-dev/motion-clips/motion-circuit-ward.mp4) | [Transit Hub Ascent](https://storage.googleapis.com/ghack-genmedia-omni-dev/motion-clips/motion-border-hub.mp4)
-> - **Series Branding Exploration**: [Cymbal Circuit Logo Concept](https://storage.googleapis.com/ghack-genmedia-omni-dev/examples/cymbal-circuit-logo.png)
+Within this world, you have wide creative freedom: invent your own unseen corners of the **Thames Valley** or the subterranean machine halls, choose any animation aesthetic you love, and decide who your protagonist is—an adventurous Eloi relic-seeker, a sharp-witted Morlock machinist, a rebellious archivist, a messenger, or something entirely unexpected.
 
 > [!NOTE]  
 > This challenge is all about building our story and character. We're expecting you to craft descriptions, which we'll use in the subsequent challenges to create prompts. Your descriptions should be detailed enough to capture the essence of your story, but keep in mind that we're not designing prompts yet.
@@ -84,15 +79,15 @@ First, create a document (e.g. Google Doc) that's shared with your whole team, s
 Then, start by designing the Core Identity for the character, which should include:
 
 - Character Name: [Insert Name]
-- Animation Style: [e.g., stylized 3D CG animation, 2D cyberpunk anime, stop-motion claymation]
-- Core Vibe/Keywords: [e.g., mysterious and brooding, hyperactive and colorful, clumsy but brilliant]
-- Key Visual Features: [e.g., bioluminescent vine tattoos, wears an oversized patched flight jacket, carries a hovering multi-tool]
+- Animation Style: [e.g., stylized 3D CG animation, 2D painterly anime, illustrated graphic-novel 2D, stop-motion claymation]
+- Core Vibe/Keywords: [e.g., curious and bold, nocturnal and inventive, serene yet fiercely determined]
+- Key Visual Features: [e.g., braided golden-vine headband and flowing ivory tunic, brass-rimmed nocturnal goggles and patched leather tool harness, carries a glowing relic lantern from the Palace of Green Porcelain]
 
 These characteristics will guide all the visuals we create for the teaser.
 
-Next, create a description of your character. Focus on **one protagonist** whose look, wardrobe, and attitude unmistakably belong to either *Cymbal Green* or *Circuit Ward*, and make the description detailed enough so that we can achieve consistency from shot to shot in the teaser.
+Next, create a description of your character. Focus on **one original protagonist** whose silhouette, wardrobe, and attitude unmistakably read as either an **Eloi** or a **Morlock** (keep **the Time Traveller** and **Weena** as background lore rather than co-stars), and make the description detailed enough so that we can achieve consistency from shot to shot in the teaser.
 
-Now, we'll craft an overall narrative to tell the story of the character and what makes them compelling. We will do this by creating textual descriptions of at least three scenes for a teaser describing what happens in each scene and how the character fits into Cymbal—rooted in either *Cymbal Green* or *Circuit Ward*, even if their story takes them into the **Transit Hub** or across to the other side of the city.
+Now, we'll craft an overall narrative to tell the story of the character and what makes them compelling. We will do this by creating textual descriptions of at least three scenes for a teaser describing what happens in each scene and how the character fits into 802,701 AD—rooted in either the sunlit Overworld or the subterranean Underworld, even if their story draws them toward **the White Sphinx**, down **the Great Wells**, or out to **the Palace of Green Porcelain**.
 
 And finally, create a stinger and title for the character that leaves a lasting impression. We'll use that text in our final teaser video.
 
@@ -101,7 +96,7 @@ And finally, create a stinger and title for the character that leaves a lasting 
 
 ### Success Criteria
 
-- You have created a core identity for a single new character from either *Cymbal Green* or *Circuit Ward* with the attributes: Character Name, Animation Style, Core Vibe/Keywords, Key Visual Features.
+- You have created a core identity for a single new **Eloi** or **Morlock** character with the attributes: Character Name, Animation Style, Core Vibe/Keywords, Key Visual Features.
 - You have created a detailed narrative of the character.
 - You have created a text description/script for at least three scenes that introduce the character into the show.
 - You have created a stinger and title for the character that leaves a lasting impression.
@@ -132,7 +127,7 @@ We will now create our character. Using Gemini Native Image (aka: Nano Banana), 
 Once you have your character's image, generate more images that depict the character at different angles (front, side, back, 3/4, etc).
 
 > [!NOTE]  
-> Given the image limit as context when generating videos and images, consider creating a "contact sheet" for the character with all images at the various angles together in one image file. For layout inspiration using minor background citizens, see the [Circuit Ward Contact Sheet Example](https://storage.googleapis.com/ghack-genmedia-omni-dev/examples/sample-contact-sheet-circuit-ward.png) and [Cymbal Green Contact Sheet Example](https://storage.googleapis.com/ghack-genmedia-omni-dev/examples/sample-contact-sheet-cymbal-green.png) in `gs://ghack-genmedia-omni-dev/examples/`.
+> Given the image limit as context when generating videos and images, consider creating a "contact sheet" for the character with all images at the various angles together in one image file.
 
 Next, create images for your storyboard visualizing the scenes crafted in the previous challenge. These storyboard images should contain accurate and consistent depictions of the character when they are shown.
 
