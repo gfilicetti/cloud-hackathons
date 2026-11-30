@@ -60,7 +60,7 @@ Every animated show has compelling characters that contribute meaningfully to th
 
 Your mission is to introduce **a single new character** to the animated series *Chronicles of 802,701 AD*—someone who unmistakably belongs to either the Overworld **Eloi** or the Underworld **Morlocks**.
 
-**Context:** *Chronicles of 802,701 AD* is an adventurous, stylized sci-fi animated series set in the distant Earth of H.G. Wells's *The Time Machine* (802,701 AD). Following the mysterious arrival of **the Time Traveller**—and the spark of curiosity left behind with **Weena**—an ancient equilibrium is beginning to stir between two starkly different worlds that evolved in isolation:
+**Context:** *Chronicles of 802,701 AD* is an adventurous, stylized sci-fi animated series set in the distant Earth of H.G. Wells's *The Time Machine*. Following the mysterious arrival of **the Time Traveller**—and the spark of curiosity left behind with **Weena**—an ancient equilibrium is beginning to stir between two starkly different worlds that evolved in isolation:
 
 - **The Overworld & the Eloi**: Across the sunlit **Thames Valley**, ruined marble colonnades, blooming fruit orchards, overgrown botanical pavilions, and crystalline arches form an ethereal surface paradise. The **Eloi** are graceful, sun-kissed surface dwellers dressed in flowing woven tunics, sun-bleached ivory and sage linens, botanical gold accents, and living floral or jade ornaments—curious, expressive, and newly awakened to the forgotten history hidden among their sunlit ruins.
 - **The Underworld & the Morlocks**: Far beneath the gardens lie the **Great Machine Caverns**, a vast nocturnal abyss of colossal churning brass-and-iron turbines, furnace-amber forge glow, electric-cyan condenser coils, and towering subterranean scaffolding. The **Morlocks** are pale, resourceful subterranean engineers recognizable by their large, expressive light-sensitive eyes (often paired with brass or tinted goggles), weathered utility harnesses, rugged workwear, and salvaged mechanical gear built to tend the ancient engines that sustain the world above.
@@ -112,7 +112,7 @@ And finally, create a stinger and title for the character that leaves a lasting 
 - Focus on your story and keep in mind that you have 45-60 seconds to tell that story.
 - Don't try to squeeze too many different things in a single scene.
 - Using Gemini is fair game, but make sure that you keep its output brief and clear.
-- Although Gemini will help with inspiration, it will generate similar (and rather bland) ideas if you enter the challenge description verbatim (we've seen far too often an architect called Elara to be the protagonist).
+- Although Gemini will help with inspiration, it will generate similar (and rather bland) ideas if you enter the challenge description verbatim.
 
 ## Challenge 2: The Visual Blueprint
 
