@@ -4,6 +4,8 @@
 
 Welcome to the future of animation! In this workshop, you will take on the role of a member of the creative team for the animated series *Chronicles of 802,701 AD*, a stylized sci-fi reimagining of H.G. Wells's classic *The Time Machine*. Your mission is to create a compelling teaser for a new character joining the show.
 
+![Chronicles of 802,701 AD](./images/chronicles-of-802701-banner.png)
+
 ![Challenge Overview](./images/character-creation-overview.png)
 
 This isn't about writing code. It's about mastering the art of the prompt. You will use Google Cloud's generative AI tools within Agent Studio to bring your vision to life. The challenge lies in guiding these models to produce a final teaser that is not just aesthetically pleasing, but also coherent, consistent, and true to the show's world, complete with expressive voice-over, graphic overlays, and a custom soundtrack.
@@ -72,7 +74,7 @@ Within this world, you have wide creative freedom: invent your own unseen corner
 > [!TIP]  
 > **Universe Lookbook & Inspiration Pack (`gs://ghack-genmedia-omni-dev/chronicles-802701/`)**: Want a visual spark before you start writing? Explore these **optional** world plates and sample character turnarounds created for *Chronicles of 802,701 AD* (you can also import any `gs://ghack-genmedia-omni-dev/chronicles-802701/` URI directly in Agent Studio). Notice that **each example below was intentionally created in a different animation style**—cycling across *Illustrated Graphic-Novel 2D*, *2D Painterly Anime*, *Stylized 3D CG Animation*, and *Stop-Motion Claymation*. These are **only examples to get your creative juices flowing**: pick whichever cohesive animation style excites your team, invent your own corners of 802,701 AD, and make your protagonist completely your own!
 >
-> - **World Plates**: [The Eloi Overworld — Stylized 3D CG](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/world-overworld-eloi.png) | [The Morlock Underworld — Stop-Motion Claymation](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/world-underworld-morlocks.png) | [The Great Wells — Illustrated Graphic-Novel 2D](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/world-great-wells.png)
+> - **World Plates**: [The Eloi Overworld — Stylized 3D CG](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/world-overworld-eloi.png) | [The Morlock Underworld — Stop-Motion Claymation](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/world-underworld-morlocks.png) | [The Great Wells — Stylized 3D CG](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/world-great-wells.png)
 > - **Sample Character Turnarounds**: [Typical Eloi — Illustrated Graphic-Novel 2D](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/turnaround-eloi.png) | [Typical Morlock — 2D Painterly Anime](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/turnaround-morlock.png)
 
 > [!NOTE]  
