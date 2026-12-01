@@ -69,6 +69,12 @@ Linking and haunting both realms are iconic thresholds from the book: **the Whit
 
 Within this world, you have wide creative freedom: invent your own unseen corners of the **Thames Valley** or the subterranean machine halls, choose any animation aesthetic you love, and design a protagonist who brings a **clear story arc** and an **unexpected twist** to 802,701 AD—whether they are a defiant Eloi relic-seeker, an inventive Morlock machinist, a secret archivist, or something that turns the established order upside down.
 
+> [!TIP]  
+> **Universe Lookbook & Inspiration Pack (`gs://ghack-genmedia-omni-dev/chronicles-802701/`)**: Want a visual spark before you start writing? Explore these **optional** world plates and sample character turnarounds created for *Chronicles of 802,701 AD* (you can also import any `gs://ghack-genmedia-omni-dev/chronicles-802701/` URI directly in Agent Studio). Notice that **each example below was intentionally created in a different animation style**—cycling across *Illustrated Graphic-Novel 2D*, *2D Painterly Anime*, *Stylized 3D CG Animation*, and *Stop-Motion Claymation*. These are **only examples to get your creative juices flowing**: pick whichever cohesive animation style excites your team, invent your own corners of 802,701 AD, and make your protagonist completely your own!
+>
+> - **World Plates**: [The Eloi Overworld — Stylized 3D CG](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/world-overworld-eloi.png) | [The Morlock Underworld — Stop-Motion Claymation](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/world-underworld-morlocks.png) | [The Great Wells — Illustrated Graphic-Novel 2D](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/world-great-wells.png)
+> - **Sample Character Turnarounds**: [Typical Eloi — Illustrated Graphic-Novel 2D](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/turnaround-eloi.png) | [Typical Morlock — 2D Painterly Anime](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/turnaround-morlock.png)
+
 > [!NOTE]  
 > This challenge is all about building our story and character. We're expecting you to craft descriptions, which we'll use in the subsequent challenges to create prompts. Your descriptions should be detailed enough to capture the essence of your story, but keep in mind that we're not designing prompts yet.
 
@@ -127,7 +133,7 @@ We will now create our character. Using Gemini Native Image (aka: Nano Banana), 
 Once you have your character's image, generate more images that depict the character at different angles (front, side, back, 3/4, etc).
 
 > [!NOTE]  
-> Given the image limit as context when generating videos and images, consider creating a "contact sheet" for the character with all images at the various angles together in one image file.
+> Given the image limit as context when generating videos and images, consider creating a "contact sheet" for the character with all images at the various angles together in one image file. For multi-angle layout inspiration (shown in two different animation styles purely to spark ideas), see the [Typical Eloi Turnaround](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/turnaround-eloi.png) and [Typical Morlock Turnaround](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/turnaround-morlock.png) in `gs://ghack-genmedia-omni-dev/chronicles-802701/`.
 
 Next, create images for your storyboard visualizing the scenes crafted in the previous challenge. These storyboard images should contain accurate and consistent depictions of the character when they are shown.
 

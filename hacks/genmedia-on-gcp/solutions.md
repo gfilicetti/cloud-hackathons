@@ -37,9 +37,9 @@ We're expecting *at least* three scenes, and having 5-7 shorter, focused shots w
 
 > Attempting to prompt "An Eloi explorer climbs down a Great Well, explores the roaring Morlock machine caverns, and uncovers a relic inside the Palace of Green Porcelain" in a single clip will likely result in a muddled or incomplete sequence. Instead, break each beat into its own focused storyboard scene and video clip.
 
-During kickoff, emphasize two coaching points to help teams balance world grounding with creative freedom:
+During kickoff, you can walk teams through the **Universe Lookbook & Inspiration Pack** hosted in `gs://ghack-genmedia-omni-dev/chronicles-802701/` (linked in Challenge 1 of the student guide). Emphasize two coaching points to help teams balance world grounding with creative freedom:
 
-- **Room to Invent & Add a Twist Within 802,701 AD**: H.G. Wells's *The Time Machine* (1895) is public domain and provides rich anchors—**Eloi**, **Morlocks**, **the White Sphinx**, **the Great Wells**, **the Palace of Green Porcelain**, and **the Thames Valley**—while leaving huge creative space. Encourage teams to choose any animation style they love (stylized 3D CG, 2D painterly anime, graphic-novel cel-shading, stop-motion claymation, etc.), invent fresh corners of the Overworld or Underworld, and push beyond a static character bio: their protagonist should have a **clear story arc** and introduce a **new twist** that disrupts or deepens the 802,701 AD universe.
+- **Multi-Style Inspiration, Not a Rigid Template**: Each of the five reference images was intentionally generated in a different animation style (*Illustrated Graphic-Novel 2D*, *2D Painterly Anime*, *Stylized 3D CG Animation*, and *Stop-Motion Claymation*) purely to get creative juices flowing. Remind teams that H.G. Wells's *The Time Machine* (1895) is public domain and provides rich anchors—**Eloi**, **Morlocks**, **the White Sphinx**, **the Great Wells**, **the Palace of Green Porcelain**, and **the Thames Valley**—while leaving huge creative space to choose one cohesive style for their own teaser, invent fresh corners of 802,701 AD, and build a protagonist with a **clear story arc** and a **new twist** that disrupts or deepens the universe.
 - **One Original Protagonist, Clear Lineage**: Teams should spotlight **one single original character** whose silhouette, clothing, and traits immediately read as either **Eloi** or **Morlock**, rather than blending the two looks or spending reference slots trying to render an entire ensemble cast.
 
 #### Pro Tips for the Students
@@ -55,7 +55,7 @@ During kickoff, emphasize two coaching points to help teams balance world ground
 
 ### Notes & Guidance
 
-Participants should take their descriptions from Challenge 1 and use either Gemini or the *AI-powered prompt writing* capabilities in Agent Platform Studio to craft image generation prompts. *Gemini Native Image* (aka *Nano Banana*) should be used both to establish the initial character look and to generate multi-angle views (or a combined character contact sheet).
+Participants should take their descriptions from Challenge 1 and use either Gemini or the *AI-powered prompt writing* capabilities in Agent Platform Studio to craft image generation prompts. *Gemini Native Image* (aka *Nano Banana*) should be used both to establish the initial character look and to generate multi-angle views (or a combined character contact sheet). If teams ask what a clean 16:9 turnaround sheet looks like, point them to the sample [Typical Eloi Turnaround](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/turnaround-eloi.png) and [Typical Morlock Turnaround](https://storage.googleapis.com/ghack-genmedia-omni-dev/chronicles-802701/turnaround-morlock.png) in `gs://ghack-genmedia-omni-dev/chronicles-802701/`.
 
 > [!IMPORTANT]  
 > Participants should avoid using the *Imagen* family of models for iterative multi-angle character sheets, as *Gemini Native Image* (aka *Nano Banana*) is much better suited for conversational subject consistency across shots.
