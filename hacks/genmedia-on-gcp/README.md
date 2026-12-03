@@ -41,7 +41,7 @@ This hack will help you master the following skills:
 ## Prerequisites
 
 - Basic understanding of generative AI concepts (text-to-image, text-to-video, text-to-speech).
-- Access to a Google Cloud project with Agent Studio enabled, including access to Gemini, Gemini Native Image (Nano Banana), Gemini Omni Flash, Gemini TTS, and Lyria models.
+- Access to a Google Cloud project with Agent Studio enabled, including access to Gemini, Nano Banana, Gemini Omni Flash, Gemini TTS, and Lyria models.
 - Access to a basic video editing tool (e.g., Google Vids, DaVinci Resolve, Adobe Premiere Pro, CapCut, iMovie, or any online editor).
 
 ## Contributors
@@ -49,8 +49,6 @@ This hack will help you master the following skills:
 - Gino Filicetti
 - Kishen Gopinath
 - Murat Eken
-- Jeff Katzen
-- Justin Grayston
 
 ## Challenge 1: From Idea to Character Narrative
 
@@ -60,29 +58,34 @@ Every animated show has compelling characters that contribute meaningfully to th
 
 #### The Character
 
-Your mission is to introduce **a single new character** to the animated series *Chronicles of 802,701 AD*—someone who unmistakably belongs to either the Overworld **Eloi** or the Underworld **Morlocks**.
+Your mission is to introduce **a single new character** to the animated series *Chronicles of 802,701 AD* — someone who unmistakably belongs to either the Overworld **Eloi** or the Underworld **Morlocks**.
 
-**Context:** *Chronicles of 802,701 AD* is an adventurous, stylized sci-fi animated series set in the distant Earth of H.G. Wells's *The Time Machine* (802,701 AD), where an ancient equilibrium is beginning to shift between two starkly different worlds that evolved in isolation:
+**Context:** *Chronicles of 802,701 AD* is an adventurous, stylized sci-fi animated series set in the distant Earth of H.G. Wells's *The Time Machine*, where an ancient equilibrium is beginning to shift between two starkly different worlds that evolved in isolation:
 
 - **The Overworld & the Eloi**: Across the sunlit **Thames Valley**, ruined marble colonnades, blooming fruit orchards, overgrown botanical pavilions, and crystalline arches form an ethereal surface paradise. The **Eloi** are graceful, sun-kissed surface dwellers dressed in flowing woven tunics, sun-bleached ivory and sage linens, botanical gold accents, and living floral or jade ornaments—curious, expressive, and newly awakened to the forgotten history hidden among their sunlit ruins.
-- **The Underworld & the Morlocks**: Far beneath the gardens lie the **Great Machine Caverns**, a vast nocturnal abyss of colossal churning brass-and-iron turbines, furnace-amber forge glow, electric-cyan condenser coils, and towering subterranean scaffolding. The **Morlocks** are pale, resourceful subterranean engineers recognizable by their large, expressive light-sensitive eyes (often paired with brass or tinted goggles), weathered utility harnesses, rugged workwear, and salvaged mechanical gear built to tend the ancient engines that sustain the world above.
+- **The Underworld & the Morlocks**: Far beneath the gardens lie the **Great Machine Caverns**, a vast nocturnal abyss of colossal churning brass-and-iron turbines, furnace-amber forge glow, electric-cyan condenser coils, and towering subterranean scaffolding. The **Morlocks** are pale, resourceful subterranean engineers recognizable by their large, expressive light-sensitive eyes, donning rugged workwear, weathered utility harnesses, and salvaged mechanical gear built to tend the ancient engines that sustain the world above.
 
-Linking and haunting both realms are iconic thresholds from the book: **the White Sphinx** (the towering weathered marble monument on the Overworld lawn whose sealed bronze pedestal hides ancient secrets between eras), **the Great Wells** (immense circular shafts plunging straight from the sunlit gardens down into the roaring Morlock machinery below), and **the Palace of Green Porcelain** (a vast, half-ruined ancient museum of forgotten science and glass-cased relics rising on a distant hill—a shared frontier of discovery).
+Linking and haunting both realms are iconic thresholds from the book: **the White Sphinx** (the towering weathered marble monument on the Overworld lawn whose sealed bronze pedestal hides ancient secrets), **the Great Wells** (immense circular shafts plunging straight from the sunlit gardens down into the roaring Morlock machinery below), and **the Palace of Green Porcelain** (a vast, half-ruined ancient museum of forgotten science and glass-cased relics rising on a distant hill).
 
-Within this world, you have wide creative freedom: invent your own unseen corners of the **Thames Valley** or the subterranean machine halls, choose any animation aesthetic you love, and design a protagonist who brings a **clear story arc** and an **unexpected twist** to 802,701 AD—whether they are a defiant Eloi relic-seeker, an inventive Morlock machinist, a secret archivist, or something that turns the established order upside down.
+Within this world, you have wide creative freedom: invent your own unseen corners of the **Thames Valley** or the subterranean machine halls, choose any animation aesthetic you like, and design a protagonist who brings a **clear story arc** and an **unexpected twist** to 802,701 AD — whether they are a defiant Eloi relic-seeker, an inventive Morlock machinist, a secret archivist, or something that turns the established order upside down.
 
 > [!TIP]  
-> **Universe Lookbook & Inspiration Pack**: Want a visual spark before you start writing? Explore these **optional** world plates and sample character turnarounds created for *Chronicles of 802,701 AD*. Notice that **each example below was intentionally created in a different animation style**—cycling across *Illustrated Graphic-Novel 2D*, *2D Painterly Anime*, *Stylized 3D CG Animation*, and *Stop-Motion Claymation*. These are **only examples to get your creative juices flowing**: pick whichever cohesive animation style excites your team, invent your own corners of 802,701 AD, and make your protagonist completely your own!
+> **Universe Lookbook & Inspiration Pack**: Want a visual spark before you start writing? Explore these **example only** world plates and sample character turnarounds created for *Chronicles of 802,701 AD*. Notice that **each example below was intentionally created in a different animation style**. These are **only examples to get your creative juices flowing**: pick whichever cohesive animation style excites your team, invent your own corners of 802,701 AD, and make your protagonist completely your own!
 >
-> - **World Plates**: [The Eloi Overworld — Stylized 3D CG](./images/world-overworld-eloi.png) | [The Morlock Underworld — Stop-Motion Claymation](./images/world-underworld-morlocks.png) | [The Great Wells — Stylized 3D CG](./images/world-great-wells.png)
-> - **Sample Character Turnarounds**: [Typical Eloi — Illustrated Graphic-Novel 2D](./images/turnaround-eloi.png) | [Typical Morlock — 2D Painterly Anime](./images/turnaround-morlock.png)
+> - **World Plates**: 
+>   - [The Eloi Overworld — Stylized 3D CG](./images/world-overworld-eloi.png) 
+>   - [The Morlock Underworld — Stop-Motion Claymation](./images/world-underworld-morlocks.png) 
+>   - [The Great Wells — Stylized 3D CG](./images/world-great-wells.png)
+> - **Sample Character Turnarounds**: 
+>   - [Typical Eloi — Illustrated Graphic-Novel 2D](./images/turnaround-eloi.png) 
+>   - [Typical Morlock — 2D Painterly Anime](./images/turnaround-morlock.png)
 
 > [!NOTE]  
 > This challenge is all about building our story and character. We're expecting you to craft descriptions, which we'll use in the subsequent challenges to create prompts. Your descriptions should be detailed enough to capture the essence of your story, but keep in mind that we're not designing prompts yet.
 
 ### Description
 
-First, create a document (e.g. Google Doc) that's shared with your whole team, so you can collaborate and keep track of your work.
+First, create a document (e.g. Google Doc) that's shared with your coach and your whole team, so you can collaborate and keep track of your work.
 
 Then, start by designing the Core Identity for the character, which should include:
 
@@ -95,9 +98,9 @@ These characteristics will guide all the visuals we create for the teaser.
 
 Next, create a description of your character. Focus on **one original protagonist** whose silhouette, wardrobe, and attitude unmistakably read as either an **Eloi** or a **Morlock**, and make the description detailed enough so that we can achieve consistency from shot to shot in the teaser.
 
-Now, we'll craft an overall narrative with a **clear story arc** (who they are, what drives them, and what changes) that adds a **new twist to the universe of 802,701 AD**—a discovery, secret, ambition, or disruption that reshapes how viewers see the Overworld and Underworld. Bring this to life by creating textual descriptions of at least three scenes for a teaser describing what happens in each scene and how the character moves through 802,701 AD—rooted in either the sunlit Overworld or the subterranean Underworld, even if their story draws them toward **the White Sphinx**, down **the Great Wells**, or out to **the Palace of Green Porcelain**.
+Now, we'll craft an overall narrative with a **clear story arc** (who they are, what drives them, and what changes) that adds a **new twist to the universe of 802,701 AD**—a discovery, secret, ambition, or disruption that reshapes how viewers see the Overworld and Underworld. Bring this to life by creating textual descriptions of at least three scenes for a teaser describing what happens in each scene and how the character moves through their world - rooted in either the sunlit Overworld or the subterranean Underworld, even if their story draws them toward **the White Sphinx**, down **the Great Wells**, or out to **the Palace of Green Porcelain**.
 
-And finally, create a stinger and title for the character that leaves a lasting impression. We'll use that text in our final teaser video.
+And finally, create a title and stinger (brief, punchy tagline) for the character that leaves a lasting impression. We'll use that text in our final teaser video.
 
 > [!NOTE]  
 > Using Gemini in this challenge is fair game, but if you want to flex your creative muscles and do your own writing, please feel free to.
@@ -107,7 +110,7 @@ And finally, create a stinger and title for the character that leaves a lasting 
 - You have created a core identity for a single new **Eloi** or **Morlock** character with the attributes: Character Name, Animation Style, Core Vibe/Keywords, Key Visual Features.
 - You have created a detailed narrative with a clear story arc that introduces a fresh twist to the universe of 802,701 AD.
 - You have created a text description/script for at least three scenes that introduce the character into the show.
-- You have created a stinger and title for the character that leaves a lasting impression.
+- You have created a title and stinger for the character that leaves a lasting impression.
 - Your work is stored in a shared document (e.g. Google Doc) that's accessible by your team.
 
 ### Learning Resources
@@ -130,9 +133,9 @@ Now that we have our character's core identity and narrative, it's time to creat
 
 ### Description
 
-We will now create our character. Using Gemini Native Image (aka: Nano Banana), generate a representative image of your character using your description of them and their core identity.
+We will now create our character. Using Nano Banana, generate a representative image of your character using your description of them and their core identity.
 
-Once you have your character's image, generate more images that depict the character at different angles (front, side, back, 3/4, etc).
+Once you have your character's image, generate more images that depict the character at different angles (front, side, back, 3/4, etc), ie: a character turn-around.
 
 > [!NOTE]  
 > Given the image limit as context when generating videos and images, consider creating a "contact sheet" for the character with all images at the various angles together in one image file. For multi-angle layout inspiration (shown in two different animation styles purely to spark ideas), see the [Typical Eloi Turnaround](./images/turnaround-eloi.png) and [Typical Morlock Turnaround](./images/turnaround-morlock.png).
